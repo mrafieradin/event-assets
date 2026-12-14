@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fichtner Consultants Malaysia Sdn. Bhd.//KL Office Opening//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kl-office-opening-20270113@fichtner.de
+DTSTAMP:20261214T050400Z
+DTSTART:20270113T033000Z
+DTEND:20270113T063000Z
+SUMMARY:Fichtner Kuala Lumpur – New Office Opening Ceremony
+LOCATION:Fichtner Consultants Malaysia Sdn. Bhd.\, Suite 17.1\, Level 17\, 
+ Block 1A\, Plaza Sentral\, Kuala Lumpur
+DESCRIPTION:Official opening of the new Kuala Lumpur office of Fichtner Con
+ sultants Malaysia Sdn. Bhd.\n\nProgramme Highlights:\n- Guest Arrival & Re
+ gistration\n- Welcome Remarks & Official Opening Ceremony\n- Office Tour &
+  Networking Refreshments\n\nEnquiries: Ms. Rosni Mohamad (Rosni.Mohamad@fi
+ chtner.de) | 03-2785 1916\nWebsite: https://www.fichtner.de
+URL:https://www.fichtner.de
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Fichtner Kuala Lumpur – New Office Opening Ceremony
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
