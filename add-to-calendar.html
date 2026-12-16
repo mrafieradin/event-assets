@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Add to Calendar – Fichtner KL New Office Opening Ceremony</title>
+  <style>
+    :root { --blue: #005AAF; --ink: #2B2B2B; --muted: #6F6F6F; --line: #D9DEE3; --bg: #F4F6F8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'Segoe UI', Arial, sans-serif; -webkit-text-size-adjust: 100%; }
+    main { max-width: 520px; margin: 0 auto; padding: 32px 16px 48px; }
+    .card { background: #FFFFFF; }
+    .logo { padding: 32px 24px 24px; text-align: center; }
+    .logo img { width: 170px; height: auto; display: inline-block; }
+    .event { background: var(--blue); color: #FFFFFF; padding: 24px; }
+    .event h1 { margin: 0 0 12px; font-size: 20px; font-weight: 600; letter-spacing: 1px; line-height: 1.35; }
+    .event p { margin: 0; font-size: 14px; line-height: 1.6; }
+    .body { padding: 24px; }
+    .notice { display: none; margin: 0 0 20px; padding: 12px 14px; background: #EAF2FB; border-left: 3px solid var(--blue); font-size: 14px; line-height: 1.5; }
+    .notice.show { display: block; }
+    h2 { margin: 0 0 14px; font-size: 15px; font-weight: 600; color: var(--blue); }
+    .options { display: grid; gap: 10px; }
+    .opt { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; border: 1px solid var(--blue); color: var(--blue); text-decoration: none; font-size: 15px; font-weight: 600; background: #FFFFFF; }
+    .opt small { display: block; margin-top: 2px; font-size: 12px; font-weight: 400; color: var(--muted); }
+    .opt::after { content: "\2192"; font-size: 18px; }
+    .opt:hover, .opt:focus-visible { background: #EAF2FB; outline: none; }
+    .opt.recommended { background: var(--blue); color: #FFFFFF; }
+    .opt.recommended small { color: #DCE9F7; }
+    .opt.recommended:hover, .opt.recommended:focus-visible { background: #004A91; }
+    .tag { display: none; margin-left: 6px; padding: 1px 6px; font-size: 11px; font-weight: 600; letter-spacing: .4px; background: #FFFFFF; color: var(--blue); vertical-align: 1px; }
+    .opt.recommended .tag { display: inline-block; }
+    .foot { margin: 20px 0 0; font-size: 13px; line-height: 1.6; color: var(--muted); }
+    .foot a { color: var(--blue); }
+    .claim { padding: 4px 24px 28px; text-align: center; }
+    .claim img { width: 190px; height: auto; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <div class="logo">
+        <img src="fichtner-logo-blue.png" width="250" height="30" alt="FICHTNER">
+      </div>
+
+      <div class="event">
+        <h1>NEW OFFICE OPENING CEREMONY</h1>
+        <p>Wednesday, 13 January 2027<br>
+           11:30 am – 2:30 pm (Malaysia time, UTC+8)<br>
+           Suite 17.1, Level 17, Block 1A, Plaza Sentral, Kuala Lumpur</p>
+      </div>
+
+      <div class="body">
+        <p class="notice" id="notice" role="status">
+          Opening the event in your calendar app&hellip; If nothing happened, or you use a different calendar, choose one below.
+        </p>
+
+        <h2>Add this event to your calendar</h2>
+        <div class="options">
+          <a class="opt" id="opt-office" href="https://outlook.office.com/calendar/0/action/compose?rru=addevent&amp;subject=Fichtner%20Kuala%20Lumpur%20%E2%80%93%20New%20Office%20Opening%20Ceremony&amp;startdt=2027-01-13T03%3A30%3A00Z&amp;enddt=2027-01-13T06%3A30%3A00Z&amp;location=Fichtner%20Consultants%20Malaysia%20Sdn.%20Bhd.%2C%20Suite%2017.1%2C%20Level%2017%2C%20Block%201A%2C%20Plaza%20Sentral%2C%20Kuala%20Lumpur&amp;body=Official%20opening%20of%20the%20new%20Kuala%20Lumpur%20office%20of%20Fichtner%20Consultants%20Malaysia%20Sdn.%20Bhd.%0A%0AProgramme%20Highlights%3A%0A-%20Guest%20Arrival%20%26%20Registration%0A-%20Welcome%20Remarks%20%26%20Official%20Opening%20Ceremony%0A-%20Office%20Tour%20%26%20Networking%20Refreshments%0A%0ADress%20code%3A%20Business%20Attire%20%2F%20Smart%20Casual%0AEnquiries%3A%20Ms.%20Rosni%20Mohamad%20%28Rosni.Mohamad%40fichtner.de%29%20%7C%20%2B60%203-2785%201916%0AWebsite%3A%20https%3A%2F%2Fwww.fichtner.de" target="_blank" rel="noopener">
+            <span>Outlook <span class="tag">RECOMMENDED</span><small>Work or school account (Microsoft 365)</small></span>
+          </a>
+          <a class="opt" id="opt-live" href="https://outlook.live.com/calendar/0/action/compose?rru=addevent&amp;subject=Fichtner%20Kuala%20Lumpur%20%E2%80%93%20New%20Office%20Opening%20Ceremony&amp;startdt=2027-01-13T03%3A30%3A00Z&amp;enddt=2027-01-13T06%3A30%3A00Z&amp;location=Fichtner%20Consultants%20Malaysia%20Sdn.%20Bhd.%2C%20Suite%2017.1%2C%20Level%2017%2C%20Block%201A%2C%20Plaza%20Sentral%2C%20Kuala%20Lumpur&amp;body=Official%20opening%20of%20the%20new%20Kuala%20Lumpur%20office%20of%20Fichtner%20Consultants%20Malaysia%20Sdn.%20Bhd.%0A%0AProgramme%20Highlights%3A%0A-%20Guest%20Arrival%20%26%20Registration%0A-%20Welcome%20Remarks%20%26%20Official%20Opening%20Ceremony%0A-%20Office%20Tour%20%26%20Networking%20Refreshments%0A%0ADress%20code%3A%20Business%20Attire%20%2F%20Smart%20Casual%0AEnquiries%3A%20Ms.%20Rosni%20Mohamad%20%28Rosni.Mohamad%40fichtner.de%29%20%7C%20%2B60%203-2785%201916%0AWebsite%3A%20https%3A%2F%2Fwww.fichtner.de" target="_blank" rel="noopener">
+            <span>Outlook.com<small>Personal Microsoft account (Outlook.com, Hotmail, Live)</small></span>
+          </a>
+          <a class="opt" id="opt-google" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Fichtner%20Kuala%20Lumpur%20%E2%80%93%20New%20Office%20Opening%20Ceremony&amp;dates=20270113T033000Z%2F20270113T063000Z&amp;details=Official%20opening%20of%20the%20new%20Kuala%20Lumpur%20office%20of%20Fichtner%20Consultants%20Malaysia%20Sdn.%20Bhd.%0A%0AProgramme%20Highlights%3A%0A-%20Guest%20Arrival%20%26%20Registration%0A-%20Welcome%20Remarks%20%26%20Official%20Opening%20Ceremony%0A-%20Office%20Tour%20%26%20Networking%20Refreshments%0A%0ADress%20code%3A%20Business%20Attire%20%2F%20Smart%20Casual%0AEnquiries%3A%20Ms.%20Rosni%20Mohamad%20%28Rosni.Mohamad%40fichtner.de%29%20%7C%20%2B60%203-2785%201916%0AWebsite%3A%20https%3A%2F%2Fwww.fichtner.de&amp;location=Fichtner%20Consultants%20Malaysia%20Sdn.%20Bhd.%2C%20Suite%2017.1%2C%20Level%2017%2C%20Block%201A%2C%20Plaza%20Sentral%2C%20Kuala%20Lumpur&amp;ctz=Asia%2FKuala_Lumpur" target="_blank" rel="noopener">
+            <span>Google Calendar <span class="tag">RECOMMENDED</span><small>Gmail or Google Workspace account</small></span>
+          </a>
+          <a class="opt" id="opt-ics" href="kl-office-opening.ics" download="kl-office-opening.ics">
+            <span>Apple Calendar / Outlook desktop <span class="tag">RECOMMENDED</span><small>Opens or downloads the .ics file (also works for any other calendar app)</small></span>
+          </a>
+        </div>
+
+        <p class="foot">
+          Adding the event to your calendar does not confirm your attendance. Please reply using the
+          <strong>Confirm Attendance</strong> button in the invitation, or contact
+          <a href="mailto:Rosni.Mohamad@fichtner.de">Ms. Rosni Mohamad</a> (<a href="tel:+60327851916">+60&nbsp;3-2785&nbsp;1916</a>).
+        </p>
+      </div>
+
+      <div class="claim">
+        <img src="engineering-consulting.png" width="272" height="21" alt="ENGINEERING + CONSULTING">
+      </div>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var ua = navigator.userAgent || "";
+      var isIOS = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+      var isMac = !isIOS && /Macintosh|Mac OS X/.test(ua);
+      var isAndroid = /Android/.test(ua);
+      var isWindows = /Windows/.test(ua);
+
+      // Highlight the option most likely to fit this device.
+      var pick = isIOS || isMac ? "opt-ics" : isAndroid ? "opt-google" : isWindows ? "opt-office" : null;
+      if (pick) document.getElementById(pick).classList.add("recommended");
+
+      // On Apple devices, open the .ics straight away (once per visit).
+      // Add ?auto=0 to the link to switch this off.
+      var params = new URLSearchParams(location.search);
+      if ((isIOS || isMac) && params.get("auto") !== "0" && !sessionStorage.getItem("ics-opened")) {
+        sessionStorage.setItem("ics-opened", "1");
+        document.getElementById("notice").classList.add("show");
+        setTimeout(function () { window.location.href = "kl-office-opening.ics"; }, 600);
+      }
+    })();
+  </script>
+</body>
+</html>
